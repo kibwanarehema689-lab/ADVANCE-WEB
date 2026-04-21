@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>EMPLOYEE REGISTRATION</title>
+        <style>
+            body{
+                font-family:Arial;
+                background: #f2f2f2;
+            }
+            .container{
+                width:300px;
+                margin:auto;
+                background:#ccc;
+                padding:10px;
+            }
+            h2{
+                text-align:center;
+            }
+            .row{
+                display: flex;
+                justify-content: space-between;
+            }
+            .row div{
+                width: 40%;
+            }
+            input{
+                margin: 4px;
+                padding: 3px;
+                width: 50%;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="containe">
+            <h2>Employee Data</h2>
+            <form>
+                <div class="row">
+                    <div>
+                        Employee ID:<input type="text" value="102"><br>
+                        Manager ID:<input type="text" value="101"><br>
+                        Emp.First Name:<input type="text" value="Fran"><br>
+                        Emp.Lat Name:<input type="text" value="Whitney"><br>
+                        Department ID:<input type="text" value="4"><br>
+                        street:<input type="text" value="49 East Washinqton street"><br>
+                        City:<input type="text" value="Needham"><br>
+                        State:<input type="text" value="MA"><br>
+                        Zip code:<input type="text" value="02192"><br>
+                        phone:<input type="text" value="6175551212"><br>
+                        Sex:
+                        <input type="radio" names="sex" value="Male">Male
+                        <input type="radio" name="sex" checked>Female
+                    </div>
+                    <div>
+                        Birth Date:<input type="date" value="1965-03-12"><br>
+                        soc sec No:<input type="text" value="123456789"><br>
+                        salary:<input type="text" value="45000"><br>
+                        start Date:<input type="date" value="1990-05-01"><br>
+                        Termination Date:<input type="date"><br>
+                        Status:
+                        <input type="radio" name="status" checked>Active<br>
+                        <input type="radio" name="status">Terminated<br>
+                        <input type="radio" name="status">on leave<br><br>
+                        Health Insurance:<input type="checkbox"checked><br>
+                        Life Insurance:<input type="checkbox" checked><br>
+                        Day Care:<input type="checkbox">
+                    </div>
+                </div>
+            </form>
+        </div>
+    </body>
+</html>

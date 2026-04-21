@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PIZZA ORDER FORM</title>
+        <style>
+             body {
+                font-family:Arial;
+                background-color:lightgray;
+             }
+             .container{
+                width: 700px;
+                margin:auto;
+                background:lightgray;
+                padding:20px;
+                border:2px solid #999;
+             }
+             h2{
+                text-align:center;
+             }
+             fieldset{
+                border: 1px solid #999;
+                margin-bottom:15px;
+                padding:10px;
+             }
+             .row{
+                display:flex;
+                gap:20px;
+             }
+             .row div{
+                width:50%;
+             }
+             input,select,textarea{
+                width:15%;
+                padding:6px;
+                margin-top:3px;
+             }
+        </style>
+    </head>
+    <body>
+         <form>
+            <fieldset>
+            <legend align="center">PIZZA ORDER FORM</legend> 
+            
+            <form>
+                <fieldset>
+                    <legend>Delivery Address</legend>
+                    <div class="row">
+                        <div>
+                            full name:<input type="text" value="Full Name"><br><br>
+                        </div>
+                        <div>
+                            street Address:<input type="text" value="Address"><br><br>
+                        </div>
+                     </div>
+                        <div class="row">
+                            <div>
+                            phone:<input type="tel" value="phone"><br><br>
+                        </div>
+                        <div>
+                            Email:<input type="email" value="Email"><br><br>
+                        </div>
+                    </div>
+                    password:<input type="password" value="password">
+
+                </fieldset>
+                <fieldset>
+                    <legend>payment Information</legend>
+                    <div class="row">
+                        <div>
+                            Card Type:
+                            <select>
+                                <opyion>master card</opyion>
+                                <option>Visa</option>
+                                <option>Discover</option>
+                            </select>
+                        </div>
+                        <div>
+                            Card Number:<input type="text" value="card Number"><br><br>
+                        </div>
+                    </div>
+                    Name on Card:<input type="text" value="Name">
+                </fieldset>
+                <fieldset>
+                    <legend>Customize Your Pizza</legend>
+                    <div class="row">
+                        <div>
+                            Pizza size:
+                            <select>
+                                <option>large</option>
+                                <option>small</option>
+                                <option>medium</option>
+                            </select>
+                        </div>
+                     <div>
+                        Quantity:<input type="number">
+                     </div>
+                    </div>
+                    Spice:
+                    <input type="checkbox">Blackpaper
+                    <input type="checkbox">Bell papers
+                    <input type="checkbox">mayonise<br><br>
+                    other requirements:
+                    <textarea rows="3" cols="30">Any other Requirement</textarea>
+                    Meat:
+                    <input type="radio" name="meat">Fish
+                    <input type="radio" name="meat">Cow
+                    <input type="radio" name="meat">Chicken
+                </fieldset>
+                        <input type="reset" value="clear order">
+                        <input type="submit" value="place order">
+            </fieldset>
+            </form>
+            </div>
+    </body>
+</html>
